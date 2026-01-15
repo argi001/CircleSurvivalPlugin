@@ -60,7 +60,7 @@ public class PlayerJoinListener implements Listener {
             player.addAttachment(plugin, "tab.group.admin", true);
             return;
         }
-        setPermissions(player);
+
         if (gameState.isPlayerRevive(player)) {
             plattformService.revivePlayerJoin(player);
             return;
@@ -80,56 +80,6 @@ public class PlayerJoinListener implements Listener {
             return;
         }
         player.kick(Component.text("Die Join Phase hat noch nicht begonnen!", TextColor.color(0xe74c3c)));
-    }
-
-
-    private void setPermissions(Player player) {
-
-        player.addAttachment(plugin, "ia.user.image.hints", true);
-        player.addAttachment(plugin, "ia.user.image.gui", true);
-        player.addAttachment(plugin, "ia.user.image.chat", true);
-        player.addAttachment(plugin, "ia.user.image.command", true);
-        player.addAttachment(plugin, "ia.user.image.sign", true);
-        player.addAttachment(plugin, "ia.user.image.book", true);
-        player.addAttachment(plugin, "ia.user.image.anvil", true);
-        player.addAttachment(plugin, "ia.user.image.gui", true);
-        player.addAttachment(plugin, "ia.user.image.use", true);
-        player.addAttachment(plugin, "ia.user.image.use.poggers", true);
-        player.addAttachment(plugin, "ia.user.image.use.kekw", true);
-        player.addAttachment(plugin, "ia.user.image.use.ez", true);
-        player.addAttachment(plugin, "ia.user.image.use.based", true);
-        player.addAttachment(plugin, "ia.user.image.use.monkas", true);
-        player.addAttachment(plugin, "ia.user.image.use.pepelook", true);
-        player.addAttachment(plugin, "ia.user.image.use.pepelove", true);
-        player.addAttachment(plugin, "ia.user.image.use.pepeloveminecraft", true);
-        player.addAttachment(plugin, "ia.user.image.use.pikao", true);
-        player.addAttachment(plugin, "ia.user.image.use.sadge", true);
-        player.addAttachment(plugin, "ia.user.image.use.monkahmm", true);
-        player.addAttachment(plugin, "ia.user.image.use.aintnoway", true);
-        player.addAttachment(plugin, "ia.user.image.use.cinema", true);
-        player.addAttachment(plugin, "ia.user.image.use.cooked", true);
-        player.addAttachment(plugin, "ia.user.image.use.deadass", true);
-        player.addAttachment(plugin, "ia.user.image.use.frfr", true);
-        player.addAttachment(plugin, "ia.user.image.use.hecrazy", true);
-        player.addAttachment(plugin, "ia.user.image.use.huh", true);
-        player.addAttachment(plugin, "ia.user.image.use.jaaa", true);
-        player.addAttachment(plugin, "ia.user.image.use.lol", true);
-        player.addAttachment(plugin, "ia.user.image.use.mhm", true);
-        player.addAttachment(plugin, "ia.user.image.use.o7", true);
-        player.addAttachment(plugin, "ia.user.image.use.omeh", true);
-        player.addAttachment(plugin, "ia.user.image.use.omegalul", true);
-        player.addAttachment(plugin, "ia.user.image.use.ong", true);
-        player.addAttachment(plugin, "ia.user.image.use.oooo", true);
-        player.addAttachment(plugin, "ia.user.image.use.pausechamp", true);
-        player.addAttachment(plugin, "ia.user.image.use.saj", true);
-        player.addAttachment(plugin, "ia.user.image.use.saved", true);
-        player.addAttachment(plugin, "ia.user.image.use.aintnoway", true);
-        player.addAttachment(plugin, "ia.user.image.use.sus", true);
-        player.addAttachment(plugin, "ia.user.image.use.toosmart", true);
-        player.addAttachment(plugin, "ia.user.image.use.wass", true);
-        player.addAttachment(plugin, "ia.user.image.use.well", true);
-        player.addAttachment(plugin, "ia.user.image.use.ww", true);
-
     }
 
     @EventHandler
