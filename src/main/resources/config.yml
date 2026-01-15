@@ -1,0 +1,8 @@
+server:
+  url: "https://twitch-api.minecraft-infinite.net/api/v1"
+  apiKey: "***"
+
+database:
+  url: ***
+  username: ***
+  password: ***

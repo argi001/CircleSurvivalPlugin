@@ -1,0 +1,40 @@
+name: CircleSurvivalPlugin
+version: '1.0'
+main: de.pano.circlesurvivalplugin.core.CircleSurvivalPlugin
+api-version: '1.21'
+depend: [ ItemsAdder ]
+
+commands:
+  challenge:
+    description: Öffnet das Admin-Menü für Minigames
+    permission: circlesurvival.challenge
+  testplatforms:
+    description: Generiert 100 Plattformen zur Vorschau
+    permission: circlesurvival.testplattform
+  regroup:
+    description: Reorganisiert die verbleibenden Spielerplattformen
+    permission: circlesurvival.regroup
+  random:
+    description: Start / Stop of player Randomizer
+    permission: circlesurvival.random
+  revive:
+    description: Belebt einen Toten Spieler wieder
+    permission: circlesurvival.revive
+  invite:
+    description: Invites Player too join
+    permission: circlesurvival.pause
+  freeze:
+    description: Toggle Freeze
+    permission: circlesurvival.freeze
+  start:
+    description: Starts the Complete Game
+    permission: circlesurvival.start
+  pause:
+    description: Pause the Complete Game
+    permission: circlesurvival.pause
+  join:
+    description: Startet / Stopped die Join Phase
+    permission: circlesurvival.join
+  vote:
+    description: Startet ein Yes or No Vote
+    permission: circlesurvival.vote

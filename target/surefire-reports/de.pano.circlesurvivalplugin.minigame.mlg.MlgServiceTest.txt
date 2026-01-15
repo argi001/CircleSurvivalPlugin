@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: de.pano.circlesurvivalplugin.minigame.mlg.MlgServiceTest
+-------------------------------------------------------------------------------
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.758 s -- in de.pano.circlesurvivalplugin.minigame.mlg.MlgServiceTest

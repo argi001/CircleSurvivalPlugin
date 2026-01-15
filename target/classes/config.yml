@@ -1,0 +1,8 @@
+server:
+  url: "https://twitch-api.minecraft-infinite.net/api/v1"
+  apiKey: "vDY5sgyzuj88uw3MicddL7Q9oLcaR3QJt4PoP7ZydXoWYliNTu"
+
+database:
+  url: jdbc:sqlserver://mcdbhugotwitch.database.windows.net:1433;database=hugo-twitch
+  username: argi001-db-admin
+  password: ASdlkjflkj3lASd3as62asd1sdkjsldf
